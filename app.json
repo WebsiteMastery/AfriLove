@@ -1,0 +1,46 @@
+{
+  "expo": {
+    "name": "AfriLove",
+    "slug": "afrilove",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1A0A2E"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.afrilove.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AfriLove needs access to your camera to take profile photos.",
+        "NSPhotoLibraryUsageDescription": "AfriLove needs access to your photo library to select profile photos.",
+        "NSMicrophoneUsageDescription": "AfriLove needs access to your microphone to record videos."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1A0A2E"
+      },
+      "package": "com.afrilove.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "RECORD_AUDIO"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-image-picker"
+    ]
+  }
+}
